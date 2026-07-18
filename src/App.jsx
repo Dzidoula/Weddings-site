@@ -13,6 +13,7 @@ import Gallery from './components/Gallery'
 import Testimonials from './components/Testimonials'
 import Faq from './components/Faq'
 import Contact from './components/Contact'
+import WhatsAppButton from './components/WhatsAppButton'
 
 function AppContent({ themeSoir, onToggleTheme }) {
   const [prefillFormula, setPrefillFormula] = useState(null)
@@ -39,6 +40,7 @@ function AppContent({ themeSoir, onToggleTheme }) {
         <Contact prefillFormula={prefillFormula} />
       </main>
       <Footer />
+      <WhatsAppButton />
     </>
   )
 }

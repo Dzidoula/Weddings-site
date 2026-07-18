@@ -1,3 +1,5 @@
+import { WHATSAPP_URL } from '../lib/whatsapp'
+
 export default function Footer() {
   return (
     <footer className="bg-anthracite px-6 py-12 text-ivoire/80">
@@ -29,7 +31,15 @@ export default function Footer() {
             Contact
           </a>
         </nav>
-        <div className="flex gap-4 text-sm">
+        <div className="flex flex-wrap gap-4 text-sm">
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-champagne"
+          >
+            WhatsApp
+          </a>
           <a
             href="https://instagram.com"
             target="_blank"

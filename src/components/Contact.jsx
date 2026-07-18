@@ -2,12 +2,14 @@ import { useEffect, useState } from 'react'
 import { motion } from 'motion/react'
 import { FORMULAS } from '../data/formulas'
 import BeninMap from './BeninMap'
+import { WHATSAPP_URL } from '../lib/whatsapp'
 
 const FORMSPREE_ENDPOINT = import.meta.env.VITE_FORMSPREE_ENDPOINT
 
 const EMPTY_FORM = {
   name: '',
   email: '',
+  phone: '',
   eventDate: '',
   budget: '',
   formula: '',
@@ -98,10 +100,18 @@ export default function Contact({ prefillFormula }) {
               </dd>
             </div>
             <div>
-              <dt className="font-medium text-anthracite">Téléphone</dt>
-              <dd>
-                <a href="tel:+2290140123456" className="hover:text-champagne">
-                  +229 01 40 12 34 56
+              <dt className="font-medium text-anthracite">Téléphone / WhatsApp</dt>
+              <dd className="space-x-3">
+                <a href="tel:+2290151414430" className="hover:text-champagne">
+                  +229 01 51 41 44 30
+                </a>
+                <a
+                  href={WHATSAPP_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-medium text-[#25D366] hover:underline"
+                >
+                  WhatsApp
                 </a>
               </dd>
             </div>
@@ -170,6 +180,22 @@ export default function Contact({ prefillFormula }) {
           <div className="grid gap-4 md:grid-cols-2">
             <label className="block">
               <span className="mb-1.5 block font-sans-body text-xs font-medium text-anthracite/70">
+                Téléphone de contact
+              </span>
+              <input
+                required
+                type="tel"
+                inputMode="tel"
+                autoComplete="tel"
+                placeholder="Ex. : +229 01 51 41 44 30"
+                value={form.phone}
+                onChange={(event) => updateField('phone', event.target.value)}
+                disabled={status === 'sending'}
+                className={fieldClass}
+              />
+            </label>
+            <label className="block">
+              <span className="mb-1.5 block font-sans-body text-xs font-medium text-anthracite/70">
                 Date de l&apos;événement
               </span>
               <input
@@ -182,26 +208,26 @@ export default function Contact({ prefillFormula }) {
                 className={fieldClass}
               />
             </label>
-            <label className="block">
-              <span className="mb-1.5 block font-sans-body text-xs font-medium text-anthracite/70">
-                Formule envisagée
-              </span>
-              <select
-                required
-                value={form.formula}
-                onChange={(event) => updateField('formula', event.target.value)}
-                disabled={status === 'sending'}
-                className={fieldClass}
-              >
-                <option value="">Choisir une formule</option>
-                {FORMULAS.map((formula) => (
-                  <option key={formula.key} value={formula.key}>
-                    {formula.name}
-                  </option>
-                ))}
-              </select>
-            </label>
           </div>
+          <label className="block">
+            <span className="mb-1.5 block font-sans-body text-xs font-medium text-anthracite/70">
+              Formule envisagée
+            </span>
+            <select
+              required
+              value={form.formula}
+              onChange={(event) => updateField('formula', event.target.value)}
+              disabled={status === 'sending'}
+              className={fieldClass}
+            >
+              <option value="">Choisir une formule</option>
+              {FORMULAS.map((formula) => (
+                <option key={formula.key} value={formula.key}>
+                  {formula.name}
+                </option>
+              ))}
+            </select>
+          </label>
           <label className="block">
             <span className="mb-1.5 block font-sans-body text-xs font-medium text-anthracite/70">
               Budget approximatif (FCFA)
