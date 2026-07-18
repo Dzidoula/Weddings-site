@@ -7,6 +7,7 @@ import Hero from './components/Hero'
 import About from './components/About'
 import Services from './components/Services'
 import Gallery from './components/Gallery'
+import Testimonials from './components/Testimonials'
 
 function AppContent() {
   const [prefillFormula, setPrefillFormula] = useState(null)
@@ -25,6 +26,7 @@ function AppContent() {
         <About />
         <Services onRequestQuote={handleRequestQuote} />
         <Gallery />
+        <Testimonials />
       </main>
       <Footer />
     </>
