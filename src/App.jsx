@@ -3,6 +3,7 @@ import { ReactLenis, useLenis } from 'lenis/react'
 import { MotionConfig } from 'motion/react'
 import Header from './components/Header'
 import Footer from './components/Footer'
+import Hero from './components/Hero'
 
 function AppContent() {
   const [prefillFormula, setPrefillFormula] = useState(null)
@@ -16,7 +17,9 @@ function AppContent() {
   return (
     <>
       <Header />
-      <main>{/* sections are added here in Tasks 5–10 */}</main>
+      <main>
+        <Hero />
+      </main>
       <Footer />
     </>
   )
