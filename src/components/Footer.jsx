@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
         <div>
           <p className="font-serif-display text-lg text-ivoire">Ever After Events</p>
-          <p className="mt-1 text-sm">Wedding planning sur-mesure, partout en France.</p>
+          <p className="mt-1 text-sm">Organisation de mariages sur-mesure, partout au Bénin.</p>
         </div>
         <nav className="flex flex-wrap gap-6 text-sm">
           <a href="#about" className="hover:text-champagne">À propos</a>

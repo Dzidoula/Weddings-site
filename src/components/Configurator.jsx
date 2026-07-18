@@ -13,7 +13,11 @@ const STEP_COUNT = 3
 
 export default function Configurator({ onRecommend }) {
   const [step, setStep] = useState(0)
-  const [answers, setAnswers] = useState({ weddingType: 'classique', guestCount: 80, budget: 10000 })
+  const [answers, setAnswers] = useState({
+    weddingType: 'classique',
+    guestCount: 150,
+    budget: 5_000_000,
+  })
   const [resultKey, setResultKey] = useState(null)
 
   function goNext() {
@@ -110,8 +114,8 @@ export default function Configurator({ onRecommend }) {
                 <input
                   id="guestCount"
                   type="range"
-                  min="10"
-                  max="300"
+                  min="30"
+                  max="500"
                   step="10"
                   value={answers.guestCount}
                   onChange={(event) => setAnswers({ ...answers, guestCount: Number(event.target.value) })}
@@ -129,15 +133,15 @@ export default function Configurator({ onRecommend }) {
                 <input
                   id="budget"
                   type="range"
-                  min="1500"
-                  max="30000"
-                  step="500"
+                  min="1000000"
+                  max="20000000"
+                  step="250000"
                   value={answers.budget}
                   onChange={(event) => setAnswers({ ...answers, budget: Number(event.target.value) })}
                   className="mt-6 w-full accent-champagne"
                 />
                 <p className="mt-2 font-sans-body text-champagne">
-                  {answers.budget.toLocaleString('fr-FR')} €
+                  {answers.budget.toLocaleString('fr-FR')} FCFA
                 </p>
               </div>
             )}

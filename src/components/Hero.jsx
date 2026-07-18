@@ -38,8 +38,8 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2, ease: 'easeOut' }}
           className="mt-4 font-sans-body text-lg text-ivoire/90"
         >
-          Ever After Events imagine et orchestre des mariages sur-mesure, du premier rendez-vous
-          jusqu'au dernier slow.
+          Ever After Events imagine et orchestre des mariages sur-mesure au Bénin, du premier
+          rendez-vous jusqu&apos;à la dernière danse.
         </motion.p>
         <motion.div
           initial={{ opacity: 0, y: 24 }}

@@ -62,9 +62,9 @@ export default function About() {
             Une agence pensée pour vos plus beaux souvenirs
           </h2>
           <p className="mt-4 font-sans-body text-anthracite/80">
-            Fondée par une wedding planner passionnée, Ever After Events accompagne les couples
-            depuis 2018 dans la conception de mariages qui leur ressemblent — élégants, sincères
-            et sans imprévu le jour J.
+            Fondée à Cotonou par une organisatrice de mariages passionnée, Ever After Events
+            accompagne les couples béninois depuis 2018 dans la conception de cérémonies qui leur
+            ressemblent — élégantes, sincères et sans imprévu le jour J.
           </p>
           <div className="mt-10 grid grid-cols-3 gap-6">
             {STATS.map((stat) => (

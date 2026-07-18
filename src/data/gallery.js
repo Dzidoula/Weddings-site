@@ -6,7 +6,7 @@ export const GALLERY_IMAGES = [
   },
   {
     id: 'photo-1749491105524-1f38156c43e0',
-    alt: 'Table de réception dressée avec flûtes de champagne et décoration florale',
+    alt: 'Table de réception dressée avec verrerie et décoration florale',
     caption: 'Réception raffinée',
   },
   {
@@ -21,7 +21,7 @@ export const GALLERY_IMAGES = [
   },
   {
     id: 'photo-1758810410416-0d4dd2a7a6cc',
-    alt: 'Invités célébrant une cérémonie de mariage en bord de mer',
+    alt: 'Invités célébrant une cérémonie de mariage en bord de mer au Bénin',
     caption: 'Cérémonies en bord de mer',
   },
   {
