@@ -4,6 +4,7 @@ import { MotionConfig } from 'motion/react'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import Hero from './components/Hero'
+import About from './components/About'
 
 function AppContent() {
   const [prefillFormula, setPrefillFormula] = useState(null)
@@ -19,6 +20,7 @@ function AppContent() {
       <Header />
       <main>
         <Hero />
+        <About />
       </main>
       <Footer />
     </>
