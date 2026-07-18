@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { ReactLenis, useLenis } from 'lenis/react'
-import { MotionConfig } from 'motion/react'
+import { MotionConfig, useReducedMotion } from 'motion/react'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import Hero from './components/Hero'
@@ -36,9 +36,11 @@ function AppContent() {
 }
 
 export default function App() {
+  const prefersReducedMotion = useReducedMotion()
+
   return (
     <MotionConfig reducedMotion="user">
-      <ReactLenis root options={{ lerp: 0.1, smoothWheel: true }}>
+      <ReactLenis root options={{ lerp: prefersReducedMotion ? 1 : 0.1, smoothWheel: !prefersReducedMotion }}>
         <AppContent />
       </ReactLenis>
     </MotionConfig>
