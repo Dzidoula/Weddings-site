@@ -3,6 +3,7 @@ import { motion } from 'motion/react'
 import { FORMULAS } from '../data/formulas'
 import Configurator from './Configurator'
 import FormulaCard from './FormulaCard'
+import ServiceExtras from './ServiceExtras'
 
 export default function Services({ onRequestQuote }) {
   const [recommendedKey, setRecommendedKey] = useState(null)
@@ -18,9 +19,9 @@ export default function Services({ onRequestQuote }) {
           className="text-center"
         >
           <h2 className="font-serif-display text-3xl text-anthracite md:text-4xl">Nos formules</h2>
-          <p className="mx-auto mt-4 max-w-2xl font-sans-body text-anthracite/70">
-            Trois façons de vous accompagner, du conseil ponctuel à la conception intégrale de
-            votre mariage. Pas sûr(e) de votre formule ? Répondez à 3 questions.
+          <p className="mx-auto mt-3 max-w-xl font-sans-body text-anthracite/70">
+            Quatre façons d&apos;accompagner votre oui — de 600 000 FCFA à Prestige. Pas sûr(e) ?
+            Le configurateur vous guide en 3 questions.
           </p>
         </motion.div>
 
@@ -34,14 +35,14 @@ export default function Services({ onRequestQuote }) {
           <Configurator onRecommend={setRecommendedKey} />
         </motion.div>
 
-        <div className="mt-16 grid gap-8 md:grid-cols-3">
+        <div className="mt-16 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
           {FORMULAS.map((formula, index) => (
             <motion.div
               key={formula.key}
               initial={{ opacity: 0, y: 24 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.6, delay: index * 0.1, ease: 'easeOut' }}
+              transition={{ duration: 0.6, delay: index * 0.08, ease: 'easeOut' }}
             >
               <FormulaCard formula={formula} highlighted={formula.key === recommendedKey} />
             </motion.div>
@@ -64,6 +65,8 @@ export default function Services({ onRequestQuote }) {
             </button>
           </motion.div>
         )}
+
+        <ServiceExtras />
       </div>
     </section>
   )

@@ -4,19 +4,46 @@ export default function Footer() {
       <div className="mx-auto flex max-w-6xl flex-col gap-6 md:flex-row md:items-center md:justify-between">
         <div>
           <p className="font-serif-display text-lg text-ivoire">Ever After Events</p>
-          <p className="mt-1 text-sm">Organisation de mariages sur-mesure, partout au Bénin.</p>
+          <p className="mt-1 text-sm">De Fidjrossè à Parakou — chaque oui compte.</p>
         </div>
         <nav className="flex flex-wrap gap-6 text-sm">
-          <a href="#about" className="hover:text-champagne">À propos</a>
-          <a href="#services" className="hover:text-champagne">Nos services</a>
-          <a href="#gallery" className="hover:text-champagne">Galerie</a>
-          <a href="#contact" className="hover:text-champagne">Contact</a>
+          <a href="#about" className="hover:text-champagne">
+            À propos
+          </a>
+          <a href="#process" className="hover:text-champagne">
+            Parcours
+          </a>
+          <a href="#experience" className="hover:text-champagne">
+            Expérience
+          </a>
+          <a href="#services" className="hover:text-champagne">
+            Nos services
+          </a>
+          <a href="#gallery" className="hover:text-champagne">
+            Galerie
+          </a>
+          <a href="#faq" className="hover:text-champagne">
+            FAQ
+          </a>
+          <a href="#contact" className="hover:text-champagne">
+            Contact
+          </a>
         </nav>
         <div className="flex gap-4 text-sm">
-          <a href="https://instagram.com" target="_blank" rel="noreferrer" className="hover:text-champagne">
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            rel="noreferrer"
+            className="hover:text-champagne"
+          >
             Instagram
           </a>
-          <a href="https://pinterest.com" target="_blank" rel="noreferrer" className="hover:text-champagne">
+          <a
+            href="https://pinterest.com"
+            target="_blank"
+            rel="noreferrer"
+            className="hover:text-champagne"
+          >
             Pinterest
           </a>
         </div>

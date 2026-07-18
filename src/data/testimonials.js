@@ -1,30 +1,30 @@
 export const TESTIMONIALS = [
   {
     name: 'Aïcha & Kwame',
-    context: 'Mariés à Cotonou, juin 2025',
+    context: 'Cotonou · juin 2025',
     quote:
-      'Ever After Events a transformé notre vision en une journée parfaite, sans le moindre stress. Chaque détail était pensé, du cortège jusqu’à la réception à Fidjrossè.',
+      'Quand nous avons dit oui à Fidjrossè, le temps s’est arrêté. Chaque détail respirait notre amour — sans un instant de stress.',
     rating: 5,
   },
   {
     name: 'Fatou & Rodrigue',
-    context: 'Mariés à Porto-Novo, septembre 2025',
+    context: 'Porto-Novo · septembre 2025',
     quote:
-      "L'équipe a géré des invités venus de la diaspora et de plusieurs villes du Bénin avec un calme et une organisation impressionnants.",
+      'Des proches venus de loin, une cérémonie coutumière puis une réception moderne : tout a coulé comme une seule longue émotion.',
     rating: 5,
   },
   {
     name: 'Mariam & Sébastien',
-    context: 'Mariés à Abomey-Calavi, mai 2026',
+    context: 'Abomey-Calavi · mai 2026',
     quote:
-      'Le configurateur en ligne nous a aidés à choisir la formule idéale dès le premier échange. Un vrai gain de temps pour notre budget en FCFA.',
+      'On a choisi notre formule le cœur léger. Le jour J, on n’a pensé qu’à danser — et à se regarder.',
     rating: 5,
   },
   {
     name: 'Grâce & Bienvenu',
-    context: 'Mariés à Ouidah, octobre 2025',
+    context: 'Ouidah · octobre 2025',
     quote:
-      "Un accompagnement humain et professionnel du premier rendez-vous jusqu'à la dernière danse sur la plage.",
-    rating: 4,
+      'De la première rencontre jusqu’à la dernière danse sur le sable, on s’est sentis portés. Comme si le monde n’existait que pour nous.',
+    rating: 5,
   },
 ]

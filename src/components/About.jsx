@@ -1,13 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { motion, useInView, animate } from 'motion/react'
 import { unsplashUrl } from '../lib/unsplash'
-
-const ABOUT_IMAGE = 'photo-1709294728779-6be509d45255'
+import { IMAGES } from '../data/images'
 
 const STATS = [
-  { value: 120, suffix: '+', label: 'mariages organisés' },
+  { value: 120, suffix: '+', label: 'mariages' },
   { value: 8, suffix: ' ans', label: "d'expérience" },
-  { value: 98, suffix: '%', label: 'de clients comblés' },
+  { value: 98, suffix: '%', label: 'cœurs comblés' },
 ]
 
 function AnimatedCounter({ to, suffix }) {
@@ -35,42 +34,58 @@ function AnimatedCounter({ to, suffix }) {
 
 export default function About() {
   return (
-    <section id="about" className="bg-ivoire px-6 py-24 md:px-16">
-      <div className="mx-auto grid max-w-6xl gap-12 md:grid-cols-2 md:items-center">
+    <section id="about" className="px-6 py-24 md:px-16">
+      <div className="mx-auto grid max-w-6xl gap-10 md:grid-cols-[1.15fr_0.85fr] md:items-center">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
+          viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.6, ease: 'easeOut' }}
+          className="grid grid-cols-2 gap-3"
         >
           <img
-            src={unsplashUrl(ABOUT_IMAGE, 900)}
-            srcSet={`${unsplashUrl(ABOUT_IMAGE, 480)} 480w, ${unsplashUrl(ABOUT_IMAGE, 900)} 900w`}
-            sizes="(min-width: 768px) 50vw, 100vw"
-            alt="Fondatrice d'Ever After Events composant un bouquet de mariage"
+            src={unsplashUrl(IMAGES.aboutMain, 900)}
+            alt="Couple en tenues traditionnelles"
             loading="lazy"
-            className="aspect-[4/5] w-full rounded-2xl object-cover shadow-lg"
+            className="col-span-2 aspect-[16/10] w-full rounded-2xl object-cover"
+          />
+          <img
+            src={unsplashUrl(IMAGES.aboutSide1, 500)}
+            alt="Tenue de mariée éclatante"
+            loading="lazy"
+            className="aspect-square w-full rounded-2xl object-cover"
+          />
+          <img
+            src={unsplashUrl(IMAGES.aboutSide2, 500)}
+            alt="Mariés en habits traditionnels"
+            loading="lazy"
+            className="aspect-square w-full rounded-2xl object-cover"
           />
         </motion.div>
+
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.6, delay: 0.15, ease: 'easeOut' }}
+          transition={{ duration: 0.6, delay: 0.1, ease: 'easeOut' }}
         >
           <h2 className="font-serif-display text-3xl text-anthracite md:text-4xl">
-            Une agence pensée pour vos plus beaux souvenirs
+            Écrire votre histoire à deux
           </h2>
-          <p className="mt-4 font-sans-body text-anthracite/80">
-            Fondée à Cotonou par une organisatrice de mariages passionnée, Ever After Events
-            accompagne les couples béninois depuis 2018 dans la conception de cérémonies qui leur
-            ressemblent — élégantes, sincères et sans imprévu le jour J.
+          <p className="mt-4 font-sans-body leading-relaxed text-anthracite/80">
+            Depuis Cotonou, nous façonnons des jours où les tissus parlent, où les familles se
+            retrouvent, et où chaque regard compte. Cérémonie coutumière ou réception contemporaine
+            — l&apos;essentiel, c&apos;est l&apos;émotion que vous emportez.
           </p>
-          <div className="mt-10 grid grid-cols-3 gap-6">
+          <p className="mt-3 font-sans-body leading-relaxed text-anthracite/70">
+            Notre rôle : enlever le stress, garder la magie, et faire de votre oui un souvenir
+            vivant.
+          </p>
+          <div className="mt-10 grid grid-cols-3 gap-4">
             {STATS.map((stat) => (
               <div key={stat.label}>
                 <AnimatedCounter to={stat.value} suffix={stat.suffix} />
-                <p className="mt-1 font-sans-body text-sm text-anthracite/70">{stat.label}</p>
+                <p className="mt-1 font-sans-body text-xs text-anthracite/65">{stat.label}</p>
               </div>
             ))}
           </div>

@@ -35,7 +35,7 @@ export default function Testimonials() {
           transition={{ duration: 0.6, ease: 'easeOut' }}
           className="font-serif-display text-3xl md:text-4xl"
         >
-          Ce qu'ils en disent
+          Ce qu&apos;ils ont ressenti
         </motion.h2>
 
         <div className="relative mt-12 min-h-[220px]">

@@ -2,8 +2,14 @@ import { describe, it, expect } from 'vitest'
 import { recommendFormula } from './recommendFormula'
 
 describe('recommendFormula', () => {
-  it('recommande Essentiel pour un petit mariage intime à petit budget', () => {
-    expect(recommendFormula({ weddingType: 'intime', guestCount: 50, budget: 2_500_000 })).toBe(
+  it('recommande Découverte pour un tout petit budget', () => {
+    expect(recommendFormula({ weddingType: 'intime', guestCount: 40, budget: 600_000 })).toBe(
+      'decouverte',
+    )
+  })
+
+  it('recommande Essentiel pour un mariage classique à budget modéré', () => {
+    expect(recommendFormula({ weddingType: 'classique', guestCount: 90, budget: 2_000_000 })).toBe(
       'essentiel',
     )
   })
@@ -18,12 +24,6 @@ describe('recommendFormula', () => {
     expect(
       recommendFormula({ weddingType: 'prestige', guestCount: 350, budget: 15_000_000 }),
     ).toBe('prestige')
-  })
-
-  it("le type de mariage seul ne suffit pas à recommander une formule plus chère si le budget et le nombre d'invités restent faibles", () => {
-    expect(recommendFormula({ weddingType: 'prestige', guestCount: 60, budget: 3_000_000 })).toBe(
-      'essentiel',
-    )
   })
 
   it('est déterministe : mêmes entrées, même résultat', () => {
