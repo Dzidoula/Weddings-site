@@ -24,6 +24,8 @@ export default function Testimonials() {
       className="bg-anthracite px-6 py-24 text-ivoire md:px-16"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
+      onFocus={() => setIsPaused(true)}
+      onBlur={() => setIsPaused(false)}
     >
       <div className="mx-auto max-w-3xl text-center">
         <motion.h2
@@ -49,6 +51,7 @@ export default function Testimonials() {
                 {'★'.repeat(testimonial.rating)}
                 {'☆'.repeat(5 - testimonial.rating)}
               </div>
+              <span className="sr-only">{testimonial.rating} étoiles sur 5</span>
               <blockquote className="mt-4 font-serif-display text-xl italic text-ivoire/90">
                 "{testimonial.quote}"
               </blockquote>

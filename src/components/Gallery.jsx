@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { GALLERY_IMAGES } from '../data/gallery'
 import { unsplashUrl } from '../lib/unsplash'
@@ -6,6 +6,17 @@ import { unsplashUrl } from '../lib/unsplash'
 export default function Gallery() {
   const [activeIndex, setActiveIndex] = useState(null)
   const activeImage = activeIndex === null ? null : GALLERY_IMAGES[activeIndex]
+
+  useEffect(() => {
+    if (activeIndex === null) return
+    function handleEscape(event) {
+      if (event.key === 'Escape') {
+        setActiveIndex(null)
+      }
+    }
+    window.addEventListener('keydown', handleEscape)
+    return () => window.removeEventListener('keydown', handleEscape)
+  }, [activeIndex])
 
   return (
     <section id="gallery" className="bg-ivoire px-6 py-24 md:px-16">
@@ -61,6 +72,7 @@ export default function Gallery() {
               transition={{ duration: 0.3, ease: 'easeOut' }}
               src={unsplashUrl(activeImage.id, 1400)}
               alt={activeImage.alt}
+              onClick={(event) => event.stopPropagation()}
               className="max-h-[85vh] max-w-full rounded-lg object-contain"
             />
             <button

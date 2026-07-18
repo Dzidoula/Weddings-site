@@ -98,7 +98,7 @@ export default function Contact({ prefillFormula }) {
               placeholder="Votre nom"
               value={form.name}
               onChange={(event) => updateField('name', event.target.value)}
-              className="rounded-lg border border-anthracite/15 bg-white px-4 py-3 font-sans-body text-sm"
+              className="rounded-lg border border-anthracite/15 bg-ivoire px-4 py-3 font-sans-body text-sm"
             />
             <input
               required
@@ -106,20 +106,21 @@ export default function Contact({ prefillFormula }) {
               placeholder="Votre email"
               value={form.email}
               onChange={(event) => updateField('email', event.target.value)}
-              className="rounded-lg border border-anthracite/15 bg-white px-4 py-3 font-sans-body text-sm"
+              className="rounded-lg border border-anthracite/15 bg-ivoire px-4 py-3 font-sans-body text-sm"
             />
           </div>
           <div className="grid gap-4 md:grid-cols-2">
             <input
               type="date"
+              aria-label="Date envisagée"
               value={form.eventDate}
               onChange={(event) => updateField('eventDate', event.target.value)}
-              className="rounded-lg border border-anthracite/15 bg-white px-4 py-3 font-sans-body text-sm"
+              className="rounded-lg border border-anthracite/15 bg-ivoire px-4 py-3 font-sans-body text-sm"
             />
             <select
               value={form.formula}
               onChange={(event) => updateField('formula', event.target.value)}
-              className="rounded-lg border border-anthracite/15 bg-white px-4 py-3 font-sans-body text-sm"
+              className="rounded-lg border border-anthracite/15 bg-ivoire px-4 py-3 font-sans-body text-sm"
             >
               <option value="">Formule envisagée</option>
               {FORMULAS.map((formula) => (
@@ -134,14 +135,14 @@ export default function Contact({ prefillFormula }) {
             placeholder="Budget approximatif"
             value={form.budget}
             onChange={(event) => updateField('budget', event.target.value)}
-            className="w-full rounded-lg border border-anthracite/15 bg-white px-4 py-3 font-sans-body text-sm"
+            className="w-full rounded-lg border border-anthracite/15 bg-ivoire px-4 py-3 font-sans-body text-sm"
           />
           <textarea
             placeholder="Parlez-nous de votre mariage de rêve"
             rows="4"
             value={form.message}
             onChange={(event) => updateField('message', event.target.value)}
-            className="w-full rounded-lg border border-anthracite/15 bg-white px-4 py-3 font-sans-body text-sm"
+            className="w-full rounded-lg border border-anthracite/15 bg-ivoire px-4 py-3 font-sans-body text-sm"
           />
           <button
             type="submit"
