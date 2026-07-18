@@ -70,3 +70,20 @@ html.theme-soir body {
 .animate-brand-pulse {
   animation: brand-pulse 1.4s ease-in-out infinite;
 }
+
+@keyframes testimonial-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.animate-testimonial-progress {
+  width: 100%;
+  transform-origin: left center;
+  animation-name: testimonial-progress;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
